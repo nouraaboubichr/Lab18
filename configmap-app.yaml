@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config-file
+data:
+  APP_MESSAGE: "Bonjour depuis ConfigMap YAML!"
+  APP_ENVIRONMENT: "staging"

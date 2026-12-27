@@ -1,0 +1,6 @@
+target/
+.secret*/
+secret-db.yaml
+local/classes/
+__pycache__/
+.env*
