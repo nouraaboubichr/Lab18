@@ -78,12 +78,7 @@ kubectl delete secret db-credentials db-credentials-yaml --ignore-not-found
 ```
 Effacer également les fichiers locaux de secrets si inutiles. Aucun secret réel n'est fourni dans l'archive.
 
-## 8. Vérifications locales facultatives
-```bash
-mkdir -p local/classes
-javac -d local/classes src/main/java/com/example/demo/ConfigView.java local/LocalCheck.java
-java -cp local/classes LocalCheck
-python -m pip install pyyaml
-python local/check_manifests.py
-```
-Le test Java vérifie la logique sans afficher un secret ; les contrôles YAML sont statiques. Kubernetes, Docker, Maven, Spring Boot et MySQL ne sont pas exécutés dans l'environnement de création du ZIP. Le test de connexion réel est à effectuer sur votre cluster.
+
+<img width="328" height="65" alt="image" src="https://github.com/user-attachments/assets/52c587f4-95a6-4841-8a64-a8771465132c" />
+<img width="282" height="81" alt="image" src="https://github.com/user-attachments/assets/52b93e78-48b2-4f58-819c-5c5ccc7b6738" />
+
